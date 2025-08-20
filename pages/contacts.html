@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Contacts</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<header>
+    <nav>
+        <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="about.html">About Club</a></li>
+            <li><a href="articles.html">Articles</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contacts.html" class="active">Contacts</a></li>
+            <li><a href="anchors.html">Anchors</a></li>
+        </ul>
+    </nav>
+</header>
+<main>
+    <div class="contacts">
+        <h1>Contact Us</h1>
+        <form action="../index.html" method="post" class="contact-form">
+            <fieldset>
+                <legend><b>Your Personal Information</b></legend>
+                <div class="form-group-inline">
+                    <span>Gender:</span>
+                    <label>
+                        <input type="radio" name="gender" value="male" required>
+                        Male
+                    </label>
+                    <label>
+                        <input type="radio" name="gender" value="female">
+                        Female
+                    </label>
+                </div>
+
+                <div class="form-group">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="age">Age:</label>
+                    <input type="number" id="age" name="age">
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend><b>Feedback About Club</b></legend>
+                <div class="form-group">
+                    <label for="topic">Topic:</label>
+                    <select id="topic" name="topic">
+                        <option value="support">Support</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="8" required></textarea>
+                </div>
+            </fieldset>
+
+            <button type="submit" class="btn-submit">Send Feedback</button>
+        </form>
+    </div>
+</main>
+<footer>
+    <p>&copy; 2025 Dedicated to Liverpool Football Club</p>
+</footer>
+</body>
+</html>
